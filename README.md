@@ -9,3 +9,4 @@ Atividades práticas desenvolvidas na disciplina de Sistemas Multimídia (CMP110
 - **[atividade_11_11_2026/](atividade_11_11_2026/)**: Aplicação de streaming de áudio RTP/UDP com controle de jitter buffer e perdas.
 - **[atividade_18_11_2026/](atividade_18_11_2026/)**: Streaming de áudio RTP/UDP entre dispositivos na rede local com configuração CLI e análise de latência.
 - **[Atividade Final/](Atividade%20Final/)**: Diagnóstico e evolução de streaming com interfaces gráficas GTK 3 para Servidor transmissor e Cliente receptor de áudio RTP/UDP em tempo real.
+- **[AED/](AED/)**: EduStream — streaming de aulas ao vivo (áudio e vídeo) com servidor, professor e aluno em C, GTK 3 e GStreamer para Linux e Windows.
